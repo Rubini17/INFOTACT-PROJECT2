@@ -1,4 +1,4 @@
-# MERN-CRAFTIGEN-WEBSITe
+# MERN-CRAFTIGEN-WEBSITE
 A Handicraft Web Application made using MERN Stack (MongoDB, Express js, React js, Node js)
 
 The Handicraft Website is composed of the following Features:
